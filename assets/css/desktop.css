@@ -1,0 +1,109 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+
+body{
+    background-color:rgba(244, 208, 78, 1) ;
+
+}
+
+.ch{
+  margin-bottom: 12px;
+}
+
+.rf{
+    margin-bottom: 24px;
+}
+
+.container{
+     display: flex;
+      justify-content: center; 
+      align-items: center; 
+
+      /* height: 100vh; */
+    padding-block: 220px;
+    padding-inline: 530px;
+}
+
+.card{
+    background-color: rgba(255, 255, 255, 1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+ margin-inline: 24px;
+  border-radius: 8px;
+  box-shadow: 18px  18px rgba(0, 0, 0, 0.9);
+}
+
+.card img{
+    width: 335px;
+    margin-block: 24px;  
+    margin-inline: 24px;     
+}
+
+.card-text{
+    margin-inline: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+}
+
+.card-text p {
+    font-size: 14px;
+    line-height: 150%;
+    font-weight:500;
+
+}
+
+.learning{
+    background-color: rgba(244, 208, 78, 1);
+    padding-block: 4px;
+    padding-inline: 14px;
+    border-radius: 4px;
+  
+    display: inline-block;
+}
+
+.yellow-text{
+    color: rgba(244, 208, 78, 1);
+    font-size: 24px;
+    line-height: 150%;
+    font-weight: 800;
+}
+.uzun-p{
+    color: rgba(127, 127, 127, 1);
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 150%;
+    width: 330px;
+}
+
+
+.person{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+
+.person img{
+    width: 32px;
+    height: 32px;
+    border-radius:50%;
+}
+
+@media (max-width: 768px) {
+  .yellow-text {
+    color: black;
+  }
+}
